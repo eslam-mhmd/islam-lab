@@ -2,13 +2,13 @@
 
 أول مشروع تجريبي بمنظومة شغل منفصلة عن شغل Antigravity الأساسي، وكله تحت الاستخدام المجاني. اكتملت أيامه التلاتة في 14 ديسمبر 2026 بقرار إسلام يكملهم في نفس اليوم.
 
-**الصفحة الحية على Cloudflare:** [islam-lab.islam-gouda.workers.dev](https://islam-lab.islam-gouda.workers.dev/)
+**الصفحة الحية على Cloudflare:** [islam-lab.eslam-mhmd.workers.dev](https://islam-lab.eslam-mhmd.workers.dev/)
 
 تصميم البوست على Canva: https://canva.link/aajwoia6nejfljp
 
 ## المنظومة
 - **GitHub** — الكود وسجل الاستخدام، على حساب eslam-mhmd.
-- **Cloudflare** — النشر على [islam-lab.islam-gouda.workers.dev](https://islam-lab.islam-gouda.workers.dev/).
+- **Cloudflare** — النشر على [islam-lab.eslam-mhmd.workers.dev](https://islam-lab.eslam-mhmd.workers.dev/).
 - **Krea** — الصورة الرئيسية.
 - **Runway** — الصورة التانية.
 - **Canva** — تصميم بوست إطلاق المعمل.
